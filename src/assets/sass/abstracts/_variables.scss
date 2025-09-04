@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&display=swap');
+
+:root {
+  // font families
+  --ff-heading: "Heebo", sans-serif;
+  --ff-body: "Heebo", sans-serif;
+
+  // line heights
+  --lh-heading: 1.2;
+  --lh-body: 1.5;
+
+  // font sizes
+  --fs-body: 16px;
+
+  // colors
+  --c-heading: #12141D;
+  --c-body: #020202;
+
+  --c-base: #171515;
+  --c-primary: #0a0c25;
+
+  --c-secondary: #8f9893;
+  --c-success: #1cb81c;
+  --c-danger: #de3434;
+  --c-warning: #ff701c;
+  --c-info: #7189ff;
+  --c-dark: #01111a;
+  --c-white: #ffffff;
+  --c-black: #000000;
+
+  // border color
+  --border-default: #ebebeb;
+  --border-light: #f0f0f0;
+  --border-dark: #ccc;
+
+  // bg colors
+  --bg-default: #f1f1f1;
+  --bg-light: #f4f4f4;
+}
