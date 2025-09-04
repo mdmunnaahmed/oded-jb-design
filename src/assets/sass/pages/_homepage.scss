@@ -496,7 +496,10 @@
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 2.5rem;
+    gap: 1rem;
+    @include breakpoint (lg) {
+      gap: 2.5rem;
+    }
   }
 
   .scroller[data-animated="true"] {

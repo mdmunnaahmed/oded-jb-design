@@ -607,7 +607,12 @@ h6 > a {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 2.5rem;
+  gap: 1rem;
+}
+@media (min-width: 992px) {
+  .logos .scroller__inner {
+    gap: 2.5rem;
+  }
 }
 .logos .scroller[data-animated=true] {
   overflow: hidden;
